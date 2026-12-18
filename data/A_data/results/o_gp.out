@@ -1,0 +1,3 @@
+GP(n,1) prime-sum: non-SAT [(4, 'UNSAT')] max n 40
+GP(n,3) prime-sum: non-SAT [] max n 40
+GP(n,5) prime-sum: non-SAT [] max n 40

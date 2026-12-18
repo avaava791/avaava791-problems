@@ -1,0 +1,5 @@
+n=32 YES
+n=33 YES
+n=34 YES
+n=43 YES
+n=47 YES

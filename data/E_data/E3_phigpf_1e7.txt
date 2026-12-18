@@ -1,0 +1,24 @@
+N=10 attractors=3 maxpeak=25 (n=7) maxsteps=4 (n=2)
+N=100 attractors=7 maxpeak=9465 (n=79) maxsteps=31 (n=79)
+N=1000 attractors=20 maxpeak=376706181 (n=281) maxsteps=1316 (n=905)
+N=10000 attractors=40 maxpeak=2964391393 (n=7487) maxsteps=1579 (n=5991)
+N=100000 attractors=90 maxpeak=12933353665 (n=26893) maxsteps=2064 (n=51907)
+N=1000000 attractors=224 maxpeak=93431382553 (n=779599) maxsteps=2256 (n=952321)
+N=10000000 attractors=568 maxpeak=1159888965921 (n=9902257) maxsteps=2413 (n=9913297)
+cycle min=811 len=14 basin=2862
+cycle min=76369 len=27 basin=296182
+cycle min=129193 len=31 basin=132316
+cycle min=1855001 len=36 basin=2511
+cycle min=14599861 len=18 basin=25
+cycle min=89951401 len=41 basin=1
+fixed points used: 562, total basin 9566102
+fix 434281 basin 5322780
+fix 6241 basin 1696645
+fix 177241 basin 1476381
+fix 39601 basin 366051
+fix 413449 basin 129924
+fix 502681 basin 91008
+fix 19321 basin 57903
+fix 316969 basin 43757
+fix 1585081 basin 42213
+fix 10259209 basin 39844

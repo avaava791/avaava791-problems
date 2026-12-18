@@ -1,0 +1,12 @@
+king grid |a-b| prime 2 UNSAT 0
+king grid |a-b| prime 3 UNSAT 0
+king grid |a-b| prime 4 UNSAT 0.1
+king grid |a-b| prime 5 UNSAT 0.6
+king grid |a-b| prime 6 UNSAT 1.0
+king grid |a-b| prime 7 UNSAT 2.2
+king grid |a-b| prime 8 UNSAT 16.2
+king grid |a-b| prime 9 UNSAT 22.2
+king grid |a-b| prime 10 UNSAT 52.6
+king grid |a-b| prime 11 UNSAT 82.0
+king grid |a-b| prime 12 TIMEOUT 100.3
+king grid |a-b| prime 13 TIMEOUT 100.2

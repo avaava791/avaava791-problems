@@ -1,0 +1,33 @@
+T4
+ 1 ...N...N...N...N
+ 2  N.Y.N.Y.N.Y.N.Y
+ 3   .N...N...N...N
+ 4    YNYNYNYNYNYNY
+ 5     ...Y...N...Y
+ 6      N.Y.N.Y.N.Y
+ 7       .Y...Y...Y
+ 8        YYYYYYYYY
+ 9         ...Y...Y
+L4
+ 1 ...N...N...N...N
+ 2  N.Y.N.Y.N.Y.N.Y
+ 3   .N...Y...N...Y
+S4
+ 1 ...N...N...N...N
+ 2  Y.Y.Y.Y.Y.Y.Y.Y
+ 3   .N...Y...Y...Y
+ 4    YNYNYNYNYNYNY
+ 5     ...Y...Y...Y
+ 6      Y.Y.Y.Y.Y.Y
+ 7       .Y...Y...Y
+ 8        YYYYYYYYY
+ 9         ...Y...Y
+10          Y.Y.Y.Y
+11           .Y...Y
+12            YYYYY
+13             ...Y
+14              Y.Y
+15               .Y
+16                Y
+
+[exited with code 0]

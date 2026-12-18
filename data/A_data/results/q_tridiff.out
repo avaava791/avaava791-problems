@@ -1,0 +1,14 @@
+triangle board |a-b| prime side 2 UNSAT 0
+triangle board |a-b| prime side 3 UNSAT 0
+triangle board |a-b| prime side 4 UNSAT 0
+triangle board |a-b| prime side 5 UNSAT 0.2
+triangle board |a-b| prime side 6 UNSAT 0.5
+triangle board |a-b| prime side 7 UNSAT 4.0
+triangle board |a-b| prime side 8 UNSAT 15.1
+triangle board |a-b| prime side 9 UNSAT 43.1
+triangle board |a-b| prime side 10 TIMEOUT 100.1
+triangle board |a-b| prime side 11 TIMEOUT 100.2
+triangle board |a-b| prime side 12 TIMEOUT 100.2
+triangle board |a-b| prime side 13 TIMEOUT 100.2
+triangle board |a-b| prime side 14 TIMEOUT 100.2
+triangle board |a-b| prime side 15 TIMEOUT 100.2

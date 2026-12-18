@@ -1,0 +1,11 @@
+triangular torus |a-b| prime 3 3 UNSAT 0
+triangular torus |a-b| prime 3 4 UNSAT 0
+triangular torus |a-b| prime 4 4 UNSAT 0.1
+triangular torus |a-b| prime 4 5 UNSAT 0.3
+triangular torus |a-b| prime 5 5 UNSAT 1.0
+triangular torus |a-b| prime 5 6 UNSAT 2.3
+triangular torus |a-b| prime 6 6 UNSAT 11.0
+triangular torus |a-b| prime 7 7 UNSAT 83.4
+triangular torus |a-b| prime 8 8 TIMEOUT 100.2
+triangular torus |a-b| prime 9 9 TIMEOUT 100.2
+triangular torus |a-b| prime 10 10 TIMEOUT 100.2

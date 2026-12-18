@@ -1,0 +1,15 @@
+torus_corners 2 COLORABLE 0.0 1100
+torus_corners 3 COLORABLE 0.0 110001100
+torus_corners 4 COLORABLE 0.0 1001011010010110
+torus_corners 5 FORCED 0.0 
+torus_corners 6 FORCED 0.0 
+torus_corners 7 FORCED 0.0 
+torus_corners 8 FORCED 0.0 
+torus_corners 9 FORCED 0.0 
+torus_corners 10 FORCED 0.0 
+torus_corners 11 FORCED 0.0 
+torus_corners 12 FORCED 0.0 
+torus_corners 13 FORCED 0.0 
+torus_corners 14 FORCED 0.0 
+torus_corners 15 FORCED 0.0 
+torus_corners 16 FORCED 0.0 

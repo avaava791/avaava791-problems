@@ -1,0 +1,12 @@
+grid_corners 3 COLORABLE 0.0 100011100
+grid_corners 4 COLORABLE 0.0 1001011010010110
+grid_corners 5 FORCED 0.0 
+grid_corners 6 FORCED 0.0 
+grid_corners 7 FORCED 0.0 
+grid_corners 8 FORCED 0.0 
+grid_corners 9 FORCED 0.0 
+grid_corners 10 FORCED 0.0 
+grid_corners 11 FORCED 0.0 
+grid_corners 12 FORCED 0.0 
+grid_corners 13 FORCED 0.0 
+grid_corners 14 FORCED 0.0 

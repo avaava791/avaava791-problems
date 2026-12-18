@@ -1,0 +1,8 @@
+# 符号付き（ホモロジー）判定 signed.py の結果（整数格子に全1ベクトルが入るか）
+T4: 3x4,3x8,3x12,4x5,4x7,4x9,4x11,5x8,5x12,5x20,5x28,7x4,7x12,9x4 -> signed-tileable ; 6x6, 1x8 -> signed-NOT
+L4: 3x4,3x12,5x12,7x12,4x5,6x6,2x6 -> signed-NOT ; 3x8,4x6,9x8,5x8 -> signed-tileable
+U5: 5x5,5x15,4x5,10x15,6x15,10x14,10x8,15x15,12x15,10x11 -> signed-tileable ; 2x5 -> signed-NOT
+Z5: 5x6,4x15,5x7,7x15,3x5 signed-tileable; T5: 7x10,9x10,10x10,5x5,5x7,4x5 signed-tileable; V5: 5x7,7x10,9x10,10x10,5x9 signed-tileable; F5: 5x5,3x5 signed-tileable
+# T4 最大詰め込み（pack.py）: 3x4 -> 2枚(隙間4), 3x8 -> 5枚(隙間4), 4x5 -> 4枚(隙間4)
+# 追加 SAT: T4 2x12 Y, 2x14 N, 2x16 Y, 6x16 Y
+# L4 SAT: 3x20 N, 3x24 Y, 3x28 N

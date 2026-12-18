@@ -1,0 +1,21 @@
+3 12 N nodes=14337
+3 20 N nodes=624897
+3 28 N nodes=25446657
+3 36 timeout
+5 8 Y nodes=13
+5 12 N nodes=199145035
+5 16 Y nodes=22
+5 20 timeout
+7 8 Y nodes=18
+7 12 timeout
+7 20 timeout
+Terminated
+9 12 timeout
+4 15 timeout
+8 13 timeout
+8 15 timeout
+6 10 timeout
+6 14 timeout
+10 10 timeout
+
+[exited with code 0]

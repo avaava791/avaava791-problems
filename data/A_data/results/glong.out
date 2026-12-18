@@ -1,0 +1,4 @@
+gauss torus long 2 14 UNSAT 0.8
+gauss torus long 2 16 SAT 0.1
+gauss torus long 2 20 SAT 1.2
+gauss torus long 4 12 UNSAT 42.3

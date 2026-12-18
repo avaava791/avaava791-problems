@@ -1,0 +1,8 @@
+balanced trees maxdeg<=3 n= 4 count 1 nonlabelable 0 []
+balanced trees maxdeg<=3 n= 6 count 3 nonlabelable 0 []
+balanced trees maxdeg<=3 n= 8 count 6 nonlabelable 0 []
+balanced trees maxdeg<=3 n= 10 count 20 nonlabelable 0 []
+balanced trees maxdeg<=3 n= 12 count 64 nonlabelable 0 []
+balanced trees maxdeg<=3 n= 14 count 253 nonlabelable 0 []
+balanced trees maxdeg<=3 n= 16 count 1022 nonlabelable 0 []
+balanced trees maxdeg<=3 n= 18 count 4485 nonlabelable 0 []

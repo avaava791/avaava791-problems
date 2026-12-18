@@ -1,0 +1,6 @@
+map 3, start<=10000000: cycles=5 escapes=178 maxvalue=50443680 (from 6305460) longest new-path=16 (from 3)
+ cycle min=12 len=10 basin=9172561 : 12 24 28 32 45 38 53 20 29 19
+ cycle min=7 len=1 basin=3 : 7
+ cycle min=9 len=1 basin=1 : 9
+ cycle min=40 len=2 basin=718790 : 40 57
+ cycle min=272 len=3 basin=108465 : 272 294 357

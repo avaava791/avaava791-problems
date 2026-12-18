@@ -1,0 +1,12 @@
+knight 3 4 SAT 0.1
+knight 4 4 UNSAT 0.5
+knight 3 6 SAT 0.1
+knight 4 5 UNSAT 0.5
+knight 4 6 SAT 0.1
+knight 5 5 UNSAT 0.3
+knight 5 6 SAT 0.2
+knight 6 6 SAT 0.7
+knight 6 7 SAT 1.5
+knight 7 7 TIMEOUT 150.2
+knight 7 8 TIMEOUT 150.3
+Terminated

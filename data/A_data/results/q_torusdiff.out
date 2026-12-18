@@ -1,0 +1,10 @@
+square torus |a-b| prime 3 3 UNSAT 0.1
+square torus |a-b| prime 3 4 UNSAT 0.1
+square torus |a-b| prime 4 4 SAT 0.1
+square torus |a-b| prime 3 5 UNSAT 0.6
+square torus |a-b| prime 4 5 SAT 0.1
+square torus |a-b| prime 5 5 SAT 1.0
+square torus |a-b| prime 6 6 SAT 0.8
+square torus |a-b| prime 7 7 SAT 7.5
+square torus |a-b| prime 8 8 SAT 7.4
+square torus |a-b| prime 10 10 TIMEOUT 100.2

@@ -1,0 +1,22 @@
+twist 2 4 0 UNSAT 0
+twist 2 4 2 UNSAT 0
+twist 2 8 2 UNSAT 0.1
+twist 2 8 4 UNSAT 0.1
+twist 2 8 6 UNSAT 0.1
+twist 2 10 2 UNSAT 0.3
+twist 2 10 4 UNSAT 0.4
+twist 2 10 6 UNSAT 0.9
+twist 2 10 8 UNSAT 0.3
+twist 3 2 1 UNSAT 0
+twist 3 4 1 UNSAT 0.0
+twist 3 4 3 UNSAT 0.0
+twist 3 6 1 UNSAT 0.1
+twist 3 6 5 UNSAT 0.1
+twist 3 8 3 UNSAT 23.0
+twist 3 8 5 UNSAT 21.0
+twist 4 2 0 UNSAT 0
+twist 4 4 0 UNSAT 0.0
+twist 4 4 2 UNSAT 0.0
+twist 5 4 1 UNSAT 0.5
+twist 5 4 3 UNSAT 0.5
+twdone

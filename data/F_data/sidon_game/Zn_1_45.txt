@@ -1,0 +1,45 @@
+n=1 N states=2 wins: 1
+n=2 N states=2 wins: 1 2
+n=3 P states=6 wins:
+n=4 P states=8 wins:
+n=5 P states=10 wins:
+n=6 P states=12 wins:
+n=7 N states=13 wins: 1 2 3 4 5 6 7
+n=8 N states=13 wins: 1 2 3 4 5 6 7 8
+n=9 N states=17 wins: 1 2 3 4 5 6 7 8 9
+n=10 N states=17 wins: 1 2 3 4 5 6 7 8 9 10
+n=11 N states=21 wins: 1 2 3 4 5 6 7 8 9 10 11
+n=12 N states=21 wins: 1 2 3 4 5 6 7 8 9 10 11 12
+n=13 P states=90 wins:
+n=14 N states=39 wins: 1 2 3 4 5 6 7 8 9 10 11 12 13 14
+n=15 P states=148 wins:
+n=16 P states=157 wins:
+n=17 P states=202 wins:
+n=18 P states=207 wins:
+n=19 P states=266 wins:
+n=20 P states=283 wins:
+n=21 P states=361 wins:
+n=22 P states=345 wins:
+n=23 P states=741 wins:
+n=24 P states=555 wins:
+n=25 P states=3070 wins:
+n=26 P states=1000 wins:
+n=27 N states=373 wins: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27
+n=28 P states=5256 wins:
+n=29 N states=462 wins: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29
+n=30 N states=535 wins: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30
+n=31 N states=592 wins: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31
+n=32 N states=529 wins: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 32
+n=33 N states=656 wins: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 32 33
+n=34 N states=624 wins: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 32 33 34
+n=35 N states=916 wins: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 32 33 34 35
+n=36 N states=893 wins: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36
+n=37 N states=1415 wins: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37
+n=38 N states=1061 wins: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38
+n=39 N states=3467 wins: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39
+n=40 N states=3025 wins: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40
+n=41 P states=20358 wins:
+n=42 P states=58662 wins:
+n=43 P states=14885 wins:
+n=44 P states=19445 wins:
+n=45 P states=20959 wins:

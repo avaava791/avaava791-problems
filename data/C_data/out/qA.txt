@@ -1,0 +1,49 @@
+Traceback (most recent call last):
+  File "/root/npC/run2.py", line 19, in <module>
+    r,c=two_color(N,E,timelimit=tl)
+        ~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "/root/npC/msat.py", line 50, in two_color
+    return r,(None if m is None else [1 if m[v]>0 else 0 for v in range(N)])
+                                           ~^^^
+IndexError: list index out of range
+Traceback (most recent call last):
+  File "/root/npC/run2.py", line 19, in <module>
+    r,c=two_color(N,E,timelimit=tl)
+        ~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "/root/npC/msat.py", line 50, in two_color
+    return r,(None if m is None else [1 if m[v]>0 else 0 for v in range(N)])
+                                           ~^^^
+IndexError: list index out of range
+Traceback (most recent call last):
+  File "/root/npC/run2.py", line 19, in <module>
+    r,c=two_color(N,E,timelimit=tl)
+        ~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "/root/npC/msat.py", line 50, in two_color
+    return r,(None if m is None else [1 if m[v]>0 else 0 for v in range(N)])
+                                           ~^^^
+IndexError: list index out of range
+tri_torus_equilateral  2 COLORABLE 0.0 1100
+tri_torus_equilateral  3 FORCED 0.0 
+tri_torus_equilateral  4 FORCED 0.0 
+tri_torus_equilateral  5 FORCED 0.0 
+tri_torus_equilateral  6 FORCED 0.0 
+tri_torus_equilateral  7 FORCED 0.1 
+tri_torus_equilateral  8 FORCED 0.0 
+tri_torus_equilateral  9 FORCED 0.1 
+tri_torus_equilateral  10 FORCED 0.1 
+tri_torus_equilateral  11 FORCED 0.1 
+tri_torus_equilateral  12 FORCED 0.1 
+torus_any_squares  2 COLORABLE 0.0 1000
+torus_any_squares  3 COLORABLE 0.0 101110000
+torus_any_squares  4 COLORABLE 0.0 1010111101010000
+torus_any_squares  5 FORCED 0.0 
+torus_any_squares  6 FORCED 0.0 
+torus_any_squares  7 FORCED 0.0 
+torus_any_squares  8 FORCED 0.1 
+torus_any_squares  9 FORCED 0.1 
+torus_any_squares  10 FORCED 0.1 
+grid_unimod  2 COLORABLE 0.0 1100
+grid_unimod  3 COLORABLE 0.0 111000111
+grid_unimod  4 COLORABLE 0.0 1111000011110000
+grid_unimod  5 COLORABLE 0.0 1111100000111110000011111
+grid_unimod  6 COLORABLE 0.0 111111000000111111000000111111000000

@@ -1,0 +1,5 @@
+all balanced trees n= 4 count 1 nonlabelable 0 maxdegs of failures []
+all balanced trees n= 6 count 3 nonlabelable 0 maxdegs of failures []
+all balanced trees n= 8 count 9 nonlabelable 3 maxdegs of failures [4, 4, 4]
+all balanced trees n= 10 count 37 nonlabelable 6 maxdegs of failures [4, 5, 5, 5, 5, 5]
+all balanced trees n= 12 count 168 nonlabelable 9 maxdegs of failures [5, 5, 6, 6, 6, 6, 6, 6, 6]

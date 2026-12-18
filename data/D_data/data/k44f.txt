@@ -1,0 +1,12 @@
+1 N 8 uncovered [1, 2, 3, 4, 5] NO
+2 N 16 uncovered [1, 2, 3, 4, 5] NO
+3 N 24 uncovered [1, 2, 3, 4, 5] NO
+4 N 32 uncovered [3, 4, 17, 18, 19] NO
+5 N 40 #blocks 211 NO 0.2 
+6 N 48 #blocks 803 YES 0.6 
+7 N 56 #blocks 2351 YES 2.8 
+8 N 64 #blocks 7247 YES 7.9 
+9 N 72 #blocks 18550 YES 77.3 
+10 N 80 #blocks 30955 YES 89.8 
+11 N 88 #blocks 53311 YES 265.2 
+12 N 96 #blocks 102294 YES 627.0 

@@ -1,0 +1,8 @@
+trees maxdeg<=3 balanced n= 10 tested 30 failures []
+trees maxdeg<=3 balanced n= 14 tested 30 failures []
+trees maxdeg<=3 balanced n= 20 tested 30 failures []
+trees maxdeg<=3 balanced n= 30 tested 30 failures []
+trees maxdeg<=3 balanced n= 40 tested 30 failures []
+trees maxdeg<=3 balanced n= 60 tested 3 failures []
+trees maxdeg<=3 balanced n= 80 tested 0 failures []
+trees maxdeg<=3 balanced n= 100 tested 0 failures []

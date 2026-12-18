@@ -1,0 +1,16 @@
+square torus 3 3 UNSAT 0
+square torus 4 4 UNSAT 0
+square torus 5 5 UNSAT 0
+square torus 6 6 UNSAT 0
+square torus 7 7 UNSAT 0
+square torus 8 8 UNSAT 0
+square torus 9 9 UNSAT 0
+square torus 10 10 UNSAT 4.1
+square torus 11 11 UNSAT 5.7
+square torus 12 12 UNSAT 32.9
+square torus 13 13 UNSAT 32.7
+square torus 14 14 UNSAT 50.5
+square torus 15 15 UNSAT 86.8
+square torus 16 16 UNSAT 97.1
+square torus 18 18 UNSAT 185.6
+square torus 20 20 TIMEOUT 200.5

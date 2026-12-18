@@ -1,0 +1,11 @@
+square flat grid 2 UNSAT 0
+square flat grid 3 UNSAT 0
+square flat grid 4 UNSAT 0
+square flat grid 5 UNSAT 0
+square flat grid 6 UNSAT 0.1
+square flat grid 7 UNSAT 0.1
+square flat grid 8 UNSAT 0.4
+square flat grid 9 UNSAT 1.1
+square flat grid 10 UNSAT 1.3
+square flat grid 11 UNSAT 7.8
+square flat grid 12 UNSAT 3.5

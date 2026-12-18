@@ -1,0 +1,29 @@
+L3
+ 1 ..N..N..N..N..N.
+ 2  .Y..Y..Y..Y..Y.
+ 3   YYYYYYYYYYYYYY
+ 4    ..Y..Y..Y..Y.
+ 5     .Y..Y..Y..Y.
+ 6      YYYYYYYYYYY
+ 7       ..Y..Y..Y.
+ 8        .Y..Y..Y.
+ 9         YYYYYYYY
+10          ..Y..Y.
+11           .Y..-.
+12            YY---
+13             ..-.
+14              .-.
+15               --
+16                .
+L4
+ 1 ...N...N...N...N
+ 2  N.Y.N.Y.N.Y.N.Y
+ 3   .N...Y...N...Y
+ 4    YNYNYNYNYNY?Y
+ 5     ...Y...?...Y
+ 6      N.Y.?.Y.?.Y
+ 7       .Y...?...Y
+ 8        YYYYY?Y?Y
+ 9         ...?...Y
+10          ?.Y.?.Y
+11           .?...-

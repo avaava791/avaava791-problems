@@ -1,0 +1,14 @@
+3d (2, 2, 2) UNSAT 0
+3d (2, 2, 4) UNSAT 0.1
+3d (2, 2, 6) SAT 0.0
+3d (2, 4, 4) TIMEOUT 150.1
+3d (2, 2, 8) SAT 0.1
+3d (2, 4, 6) SAT 0.2
+3d (4, 4, 4) TIMEOUT 150.1
+3d (2, 2, 10) SAT 0.1
+3d (2, 6, 6) SAT 17.1
+3d (4, 4, 6) TIMEOUT 150.1
+3d (2, 4, 8) SAT 5.0
+3d (4, 6, 6) TIMEOUT 150.2
+3d (4, 4, 8) TIMEOUT 150.2
+Terminated

@@ -1,0 +1,10 @@
+tri torus p or 2p 3 3 UNSAT 0
+tri torus p or 2p 3 4 UNSAT 0
+tri torus p or 2p 4 4 UNSAT 0.0
+tri torus p or 2p 4 5 UNSAT 0.3
+tri torus p or 2p 5 5 UNSAT 2.2
+tri torus p or 2p 6 6 TIMEOUT 120.1
+tri torus p or 2p 7 7 TIMEOUT 120.1
+tri torus p or 2p 8 8 TIMEOUT 120.1
+tri torus p or 2p 9 9 TIMEOUT 120.1
+Terminated

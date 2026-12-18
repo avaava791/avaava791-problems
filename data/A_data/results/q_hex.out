@@ -1,0 +1,10 @@
+honeycomb torus 2 4 UNSAT 0
+honeycomb torus 4 4 SAT 0.1
+honeycomb torus 2 6 SAT 0.1
+honeycomb torus 4 6 SAT 0.2
+honeycomb torus 6 6 SAT 0.2
+honeycomb torus 4 8 SAT 0.2
+honeycomb torus 6 8 SAT 0.4
+honeycomb torus 8 8 SAT 0.6
+honeycomb torus 10 10 SAT 0.9
+honeycomb torus 12 12 SAT 5.2
